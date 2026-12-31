@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101a32">
+<title>Happy New Year 2027 — For My Girl</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--night:#101a32;--night2:#172440;--cream:#fbf4e8;--paper:#fffaf0;--red:#a83e4b;--gold:#dfc18c;--ink:#30384e}
+*{box-sizing:border-box}
+html{min-height:100%;scroll-behavior:smooth}
+body{margin:0;min-height:100vh;font-family:"DM Sans",sans-serif;color:#fff;background:radial-gradient(ellipse at 50% 35%,#263657 0,#141f39 48%,#0b1327 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.32;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:57px 57px}
+main{min-height:100vh;position:relative;z-index:1}
+.screen{display:none;min-height:100vh;min-height:100svh;padding:34px 18px 40px;align-items:center;justify-content:center;flex-direction:column;text-align:center;animation:appear .55s ease both}
+.screen.active{display:flex}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.kicker{font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:13px}
+.script{font-family:"Great Vibes",cursive;font-weight:400}
+.cover-title{font:500 clamp(2.4rem,7vw,4.5rem)/1.08 "Playfair Display",serif;margin:0}
+.cover-title em{font-family:"Great Vibes",cursive;font-style:normal;color:#eac7a0;font-size:1.28em}
+.new-year{font:500 clamp(1.3rem,4vw,2.1rem) "Playfair Display",serif;letter-spacing:.23em;color:#e8c995;margin:18px 0 4px;text-shadow:0 2px 20px #d7ad6b33}
+.cover-sub{color:#c2cadd;line-height:1.75;max-width:440px;margin:14px auto 27px;font-size:.92rem}
+.envelope-scene{width:min(430px,88vw);height:270px;position:relative;perspective:1100px;margin:0 auto 17px;filter:drop-shadow(0 24px 35px #03081799)}
+.envelope{position:absolute;inset:28px 0 0;height:220px;background:#e8d6b7;border-radius:5px;cursor:pointer;box-shadow:0 12px 25px #0005;overflow:visible;outline-offset:8px}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,#f6e8ce,#d9c29e);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:3;border-radius:4px}
+.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(35deg,#d0b58b,#f0dfc2);clip-path:polygon(0 100%,50% 45%,100% 100%);z-index:4;border-radius:4px}
+.flap{position:absolute;left:0;top:0;width:100%;height:58%;background:linear-gradient(145deg,#f7e9ce,#d8c09a);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;z-index:5;transition:transform .8s cubic-bezier(.2,.7,.2,1),z-index 0s}
+.envelope.open .flap{transform:rotateX(180deg);z-index:1;transition:transform .8s cubic-bezier(.2,.7,.2,1),z-index 0s .35s}
+.letter-peek{position:absolute;left:8%;width:84%;height:175px;bottom:14px;background:var(--paper);z-index:2;display:flex;align-items:center;justify-content:center;color:var(--red);font:2.1rem "Great Vibes",cursive;border:1px solid #d8c8aa;transition:transform .8s ease}
+.envelope.open .letter-peek{transform:translateY(-95px)}
+.seal{position:absolute;z-index:6;left:50%;top:58%;transform:translate(-50%,-50%);width:57px;height:57px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c76b70,#8f2f40 75%);border:2px solid #e9c69b;box-shadow:0 3px 9px #53303a66;display:grid;place-items:center;color:#fbe8d0;font-size:1.45rem;transition:opacity .25s}
+.envelope.open .seal{opacity:0}
+.cover-sub{transition:opacity .3s}#home:has(.envelope.open) .cover-sub{opacity:0}
+.tap{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:#e7c99a}
+.page-card{width:min(790px,100%);background:var(--paper);color:var(--ink);padding:clamp(24px,5vw,54px);text-align:left;box-shadow:0 25px 80px #03081799;border:1px solid #dfcfb1;position:relative}
+.page-card:before{content:"";position:absolute;inset:9px;border:1px solid #e3d5bd;pointer-events:none}
+.page-head{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #e2d5c0;padding-bottom:14px;margin-bottom:25px;color:#987b63;font-size:.65rem;letter-spacing:.16em;text-transform:uppercase}
+.page-head .mini-heart{font-size:1.4rem;color:var(--red)}
+.page-card h2{font:400 clamp(2.25rem,6vw,3.2rem) "Great Vibes",cursive;color:var(--red);margin:0 0 19px}
+.page-card p{font:clamp(.98rem,2vw,1.08rem)/1.85 "Playfair Display",serif;margin:0 0 16px}
+.page-number{text-align:center;color:#a58d71;font-size:.63rem;letter-spacing:.18em;margin-top:22px;text-transform:uppercase}
+.nav{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:20px;flex-wrap:wrap}
+.nav button{border:1px solid #d8bd8b;background:transparent;color:#f4dfbd;padding:12px 19px;border-radius:99px;font:500 .76rem "DM Sans";letter-spacing:.05em;cursor:pointer;transition:.2s}
+.nav button.primary{background:#e8c99a;color:#192440;border-color:#e8c99a}
+.nav button:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.poem-card{width:min(720px,100%)}
+.poem{white-space:pre-line;background:#f5eddf;border-left:2px solid #b65a62;padding:clamp(16px,3vw,25px);font:italic clamp(.9rem,1.8vw,1.04rem)/1.85 "Playfair Display",serif;color:#3c4559;overflow-wrap:anywhere}
+.center{text-align:center}.center p{max-width:580px;margin:0 auto 16px}
+.wish-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.wish{padding:18px 12px;background:#f5eddf;border:1px solid #e6d9c2;text-align:center;min-width:0}
+.wish strong{display:block;font:2.4rem "Great Vibes",cursive;color:var(--red)}
+.wish b{display:block;font:500 1rem/1.6 "Playfair Display",serif}
+.wish small{display:block;color:#666d7d;line-height:1.6;margin-top:8px}
+.final-love{font:clamp(2.4rem,7vw,4.2rem) "Great Vibes",cursive;color:var(--red);margin:20px 0}
+footer{color:#8893ad;font-size:.62rem;letter-spacing:.16em;margin-top:20px}
+@media(max-width:600px){
+ .screen{padding:24px 12px 30px}
+ .envelope-scene{height:235px;width:min(390px,90vw)}
+ .envelope{height:190px}.letter-peek{height:150px}
+ .page-card{padding:25px 21px}
+ .page-card p{line-height:1.78}
+ .wish-grid{grid-template-columns:1fr}
+ .poem{font-size:.91rem;line-height:1.78;padding:16px 13px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="screen active" id="home">
+  <div class="kicker">A little surprise, made with love</div>
+  <h1 class="cover-title">For you,<br><em>my love</em></h1>
+  <div class="new-year">HAPPY NEW YEAR 2027</div>
+  <p class="cover-sub">A new year is beginning, and I have a few words I've been wanting you to read. I made this little surprise just for you.</p>
+  <div class="envelope-scene">
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the love letter">
+      <div class="letter-peek">A letter for my girl ♥</div>
+      <div class="flap"></div><div class="seal">♥</div>
+    </div>
+  </div>
+  <div class="tap">♡ &nbsp; Tap the envelope to open &nbsp; ♡</div>
+  <footer>31 DECEMBER 2026 · WITH LOVE, ALWAYS</footer>
+</section>
+
+<section class="screen" id="letter1">
+  <article class="page-card">
+    <div class="page-head"><span>For my favourite person · 01</span><span class="mini-heart">♥</span></div>
+    <h2>My love, ❤️</h2>
+    <p>As we step into another year, there is  one thing I want you to know: no matter how many years pass, how many things change, or how difficult life gets, my feelings for you will always remain genuine.</p>
+    <p>I don't know what this new year has planned for us but I hope it brings us more reasons to smile, more beautiful memories, more little moments together, and more strength to face everything side by side.</p>
+    <p>I want to see you achieve everything you have ever dreamed of. I want to see you grow, succeed, become the person you have always wanted to be, and I will always be there, cheering for you, believing in you, and reminding you how special you are whenever you forget.</p>
+    <div class="page-number">— A few things I want you to know —</div>
+  </article>
+  <nav class="nav"><button onclick="go('home')">← Envelope</button><button class="primary" onclick="go('letter2')">Turn the page →</button></nav>
+</section>
+
+<section class="screen" id="letter2">
+  <article class="page-card">
+    <div class="page-head"><span>My heart to yours · 02</span><span class="mini-heart">♥</span></div>
+    <p>And honestly, I don't need a perfect year. I just want a year where I get to love you, understand you a little better, make you laugh a little more, hold your hand through difficult days, and keep choosing you in every season of life.</p>
+    <p>I want to love you in a way that makes you feel cherished like never before. In a way where you never have to question how much you mean to me, where you feel heard, understood, respected and appreciated, even on the days when you don't feel your best.</p>
+    <p>I want to be someone you can come to after a long day, someone you can share your happiest moments with and someone who stays beside you when things are not going right. I don't promise that I will always have the right words, but I promise I will always try to understand your heart.</p>
+    <p>If life gives me a thousand new beginnings, I would still want every single one of them to begin with you.</p>
+    <p>Thank you for being a beautiful part of my life. I hope this year is gentle with your heart and brings you all the happiness you deserve.</p>
+    <p>Happy New Year, my love. ❤️</p>
+    <p>One year closer to all the dreams we talk about, and hopefully, one year closer to the life we dream of building together.</p>
+    <p>I love you, today, tomorrow, and in all the years waiting for us. ❤️</p>
+    <div class="page-number">— And now, a little something more —</div>
+  </article>
+  <nav class="nav"><button onclick="go('letter1')">← Previous page</button><button class="primary" onclick="go('poem')">Read my poem →</button></nav>
+</section>
+
+<section class="screen" id="poem">
+  <article class="page-card poem-card">
+    <div class="page-head"><span>As 2026 comes to an end · 03</span><span class="mini-heart">♥</span></div>
+    <h2>And finally, a few words from my heart as 2026 comes to an end...</h2>
+    <div class="poem">Three wishes for the moments we share,
+Seven promises to show how much I care,
+Nine thousand dreams I want to chase with you,
+One heart that beats for nobody but you.
+One love to cherish you,
+One soul to stand beside you,
+One hand to hold through every storm,
+One lifetime to keep your heart warm.
+In a world where everything may change,
+My love for you will remain the same.
+Through every season, wherever we are,
+You'll always be my favourite part.
+One love to rule my heart,
+One love to fill my days,
+One girl to love forever,
+And that girl is you, always. ❤️</div>
+    <p style="margin-top:22px">Here's to another year of us, of growing together, learning together, and making memories that we'll look back on with the biggest smiles.</p>
+    <p>No matter where life takes us, I hope we never stop finding our way back to each other.</p>
+    <p>Forever choosing you, my love. ❤️</p>
+    <p>Happy New Year, my love.</p>
+    <p style="margin-top:28px;text-align:right">With all my love,<br>Yours, always and forever,<br><span style="font:2.4rem 'Great Vibes',cursive;color:var(--red)">Paras ❤️</span></p>
+    <div class="page-number">— Every line, from my heart —</div>
+  </article>
+  <nav class="nav"><button onclick="go('letter2')">← Previous page</button><button class="primary" onclick="go('wishes')">One last page →</button></nav>
+</section>
+
+<section class="screen" id="wishes">
+  <article class="page-card center">
+    <div class="page-head"><span>A new chapter · 04</span><span class="mini-heart">♥</span></div>
+    <h2>My wishes for us</h2>
+    <p>Three little wishes for the year ahead. And a thousand more that I hope we get to live together.</p>
+    <div class="wish-grid">
+      <div class="wish"><strong>01</strong><b>Always stay happy, no matter what life brings.</b></div>
+      <div class="wish"><strong>02</strong><b>Achieve all your dreams and become everything you've ever wanted to be.</b></div>
+      <div class="wish"><strong>03</strong><b>Keep loving me and keep choosing me, just as I will always choose you.</b></div>
+    </div>
+    <div class="final-love">Happy New Year, my girl. ❤️</div>
+    <p>Here's to 2027, to your dreams, to our memories, and to all the beautiful beginnings still waiting for us.</p>
+    <p style="font-family:'Great Vibes',cursive;font-size:2rem;color:#a83e4b">I love you. Always.</p>
+    <div class="page-number">— Yours, in every new beginning —</div>
+  </article>
+  <nav class="nav"><button onclick="go('poem')">← Read poem again</button><button class="primary" onclick="go('home')">Back to envelope ♥</button></nav>
+</section>
+</main>
+<script>
+function go(id){
+ document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));
+ const target=document.getElementById(id);
+ target.classList.add("active");
+ window.scrollTo({top:0,behavior:"instant"});
+ if(id==="home"){clearTimeout(timer);opening=false;env.classList.remove("open");}
+}
+const env=document.getElementById("envelope");
+let opening=false,timer;
+function openLetter(){
+ if(opening)return;opening=true;env.classList.add("open");
+ timer=setTimeout(()=>go("letter1"),1500);
+}
+env.addEventListener("click",openLetter);
+env.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openLetter();}});
+</script>
+</body>
+</html>
